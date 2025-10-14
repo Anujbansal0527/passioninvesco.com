@@ -1,0 +1,87 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.contactFormSection {
+    background: var(--rv-white);
+    background: #020024;
+    background: linear-gradient(90deg, var(--rv-white) 50%, rgb(var(--rv-primary-rgb)/0.1) 50%);
+    @include mediascreen(992px) {
+        background: linear-gradient(180deg, var(--rv-white) 45%, rgb(var(--rv-primary-rgb)/0.1) 45%);
+    }
+    .contactsfRow {
+        .contactsfCol1 {
+            max-width: calc(50% - 15px);
+            @include mediascreen(992px) {
+                max-width: 100%;
+            }
+            @include mediascreen(575px) {
+                max-width: 100%;
+            }
+        }
+        .contactsfCol {
+            max-width: calc(50% - 15px);
+            @include mediascreen(992px) {
+                max-width: 100%;
+            }
+        }
+    }
+    .contactInfoCardrow {
+        padding-top: 50px;
+    }
+    .contactInfoCard {
+        padding: 20px 0;
+        .contactInfoBody {
+            display: flex;
+            gap: 30px;
+            .iconBox {
+                max-width: 50px;
+                width: 100%;
+                height: 50px;
+                img {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+            p {
+                line-break: anywhere;
+            }
+        }
+    }
+    .contactForm {
+        padding: 0px 50px;
+        @include mediascreen(575px) {
+            padding: 0;
+        }
+        h5 {
+            margin-bottom: 20px;
+        }
+        select {
+            margin-bottom: 20px !important;
+            padding: 0 15px !important;
+        }
+        textarea,
+        select,
+        input {
+            border: 1px solid var(--rv-primary);
+            border-radius: 3px;
+            padding: 10px 15px;
+            background: #0000;
+            color: var(--rv-bleck);
+            &:focus {
+                outline: unset;
+                border: 1px solid #008000;
+                box-shadow: unset;
+            }
+        }
+        select,
+        input {
+            height: 40px;
+        }
+        textarea {
+            height: 100px;
+        }
+    }
+}

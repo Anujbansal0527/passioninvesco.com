@@ -1,0 +1,120 @@
+.realtimemarketSection {
+  position: relative;
+}
+
+/* ---------- LEFT COLUMN ---------- */
+.content {
+  text-align: left;
+}
+
+.heading span {
+  background-image: url("/images/hadding.svg");
+  background-repeat: no-repeat;
+  background-position: bottom;
+  background-size: 100% 100%;
+  padding: 10px;
+}
+
+/* ---------- CARD STYLING ---------- */
+.card {
+  border: 1px solid rgba(var(--rv-primary-rgb) / 40%);
+  border-radius: 10px;
+  background: rgba(var(--rv-primary-rgb) / 10%);
+  box-shadow: 0 0 5px 0 #ddd;
+  padding: 20px;
+  text-align: center;
+  transition: 0.5s;
+  animation: bounce 2.5s linear infinite;
+  max-width: 290px;
+  width: 100%;
+  height: fit-content;
+}
+
+@media (max-width: 768px) {
+  .card {
+    max-width: 100%;
+  }
+}
+
+.cardInner{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 10px 0 #ddd;
+}
+
+.cardInner img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin: 0 auto 20px;
+}
+
+.cardInner p {
+  font-weight: 600;
+}
+
+.cardInner h6 {
+  color: var(--rv-secondary);
+  margin-bottom: 8px;
+}
+
+.cardInner ul {
+  padding-left: 30px;
+  text-align: left;
+}
+
+.cardInner ul li {
+  list-style: disc;
+  padding: 5px 0;
+  font-weight: 600;
+}
+
+.cardInner ul li::marker {
+  color: var(--rv-secondary);
+  font-size: 22px;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+}
+
+/* Staggered Delays */
+.delay1 {
+  animation-delay: 1s;
+}
+
+.delay2 {
+  animation-delay: 2.5s;
+}
+
+.delay3 {
+  animation-delay: 4s;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+  .card {
+    flex: 1 1 100%;
+  }
+  .delay3 {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 575px) {
+  .card {
+    width: 100%;
+  }
+}

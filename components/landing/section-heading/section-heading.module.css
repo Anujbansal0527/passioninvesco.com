@@ -1,0 +1,66 @@
+/* Base styles */
+.smalltitle {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--rv-primary);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.miniTitle {
+  letter-spacing: 4px;
+  font-size: 14px;
+  color: var(--rv-black);
+  margin-bottom: 8px;
+}
+
+.headingTitle {
+  font-size: 44px;
+  line-height: 55px;
+  padding-bottom: 20px;
+  color: var(--rv-black);
+}
+
+.headingTitle span {
+  background-image: url("/images/hadding-line.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: bottom;
+  display: inline-block;
+  position: relative;
+}
+
+/* Tablet (768px - 1024px) */
+@media only screen and (max-width: 1024px) {
+  .headingTitle {
+    font-size: 36px;
+    line-height: 45px;
+    padding-bottom: 16px;
+  }
+
+  .smalltitle {
+    font-size: 14px;
+  }
+
+  .miniTitle {
+    font-size: 12px;
+  }
+}
+
+/* Mobile (up to 767px) */
+@media only screen and (max-width: 767px) {
+  .headingTitle {
+    font-size: 25px;
+    line-height: 36px;
+    padding-bottom: 12px;
+  }
+
+  .smalltitle {
+    font-size: 12px;
+  }
+
+  .miniTitle {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+}

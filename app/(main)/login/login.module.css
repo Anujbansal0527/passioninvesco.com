@@ -1,0 +1,147 @@
+ .loginPage {
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .loginWrapper {
+   padding: 100px;
+   background: linear-gradient(var(--rv-primary-light), var(--rv-primary));
+   border-radius: 20px;
+ }
+
+ .loginBox {
+   position: relative;
+   background: rgba(255, 255, 255, 0.199);
+   border-radius: 20px;
+   /* backdrop-filter: blur(10px); */
+   padding: 50px;
+   box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+   text-align: center;
+   border: 2px solid #fff;
+ }
+
+ .userIcon {
+   position: absolute;
+   top: -35px;
+   left: 50%;
+   transform: translateX(-50%);
+   background: black;
+   color: white;
+   width: 70px;
+   height: 70px;
+   border-radius: 50%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .roleTabs {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 20px;
+  grid-template-columns: repeat(3, 1fr); /* Desktop: 3 buttons in a row */
+}
+
+/* Mobile: 2 buttons per row */
+@media screen and (max-width: 600px) {
+  .roleTabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+ .tabBtn {
+   padding: 6px 12px;
+   border: none;
+   cursor: pointer;
+   border-radius: 5px;
+   font-weight: 600;
+   transition: 0.3s;
+   border: 1px solid var(--rv-primary);
+   color: var(--rv-primary);
+ }
+
+ .tabBtn.active {
+   background: var(--rv-primary);
+   color: white;
+ }
+
+ .inputGroup {
+   position: relative;
+   margin: 15px 0;
+ }
+
+ .inputGroup .icon {
+   position: absolute;
+   top: 50%;
+   left: 10px;
+   transform: translateY(-50%);
+   color: #555;
+ }
+
+ .inputGroup input {
+   width: 100%;
+   padding: 10px 35px 10px 35px;
+   border-radius: 5px;
+   border: 1px solid #bbb;
+   font-size: 15px;
+ }
+
+ .eyeIcon {
+   position: absolute;
+   right: 10px;
+   top: 50%;
+   transform: translateY(-50%);
+   cursor: pointer;
+ }
+
+ .forgotPassword {
+   text-align: right;
+   font-size: 13px;
+   margin-top: 5px;
+ }
+
+ .forgotPassword a {
+   color: var(--rv-primary);
+   text-decoration: none;
+ }
+
+ .errorMsg {
+   color: red;
+   font-size: 14px;
+   margin-top: 10px;
+ }
+
+ .loginBtn {
+   width: 100%;
+   padding: 10px;
+   background: var(--rv-primary);
+   color: white;
+   border: none;
+   border-radius: 25px;
+   margin-top: 15px;
+   font-weight: bold;
+   cursor: pointer;
+   transition: 0.3s;
+ }
+
+ .loginBtn:hover {
+   background: #0099a6;
+ }
+
+
+ @media screen and (max-width: 600px) {
+   .loginWrapper {
+     padding: 20px;
+   }
+
+   .loginBox {
+     padding: 30px;
+   }
+
+   .userIcon {
+     width: 60px;
+     height: 60px;
+   }
+ }

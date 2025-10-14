@@ -1,0 +1,100 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.ourServices {
+    background: var(--rv-bg-primary);
+    .ourServiceContent {
+        margin: 0 auto;
+        max-width: 950px;
+        text-align: center;
+        h3,
+        p {
+            color: var(--rv-white);
+        }
+    }
+    .ourServiceList {
+        border-top: 1px solid rgb(255 255 255 / 70%);
+        border-bottom: 1px solid rgb(255 255 255 / 70%);
+        .ourServiceCard {
+            max-width: 1140px;
+            // border-right: 1px solid rgb(255 255 255 / 70%);
+            border-left: 1px solid rgb(255 255 255 / 70%);
+            @include mediascreen(767px) {
+                border: unset;
+            }
+            margin: 0 auto;
+        }
+        .serviceItemLink {
+            padding: 40px 0;
+            display: block;
+            border-right: 1px solid rgb(255 255 255 / 70%);
+            @include mediascreen(767px) {
+                border: unset;
+            }
+            .serviceItem {
+                padding: 0 30px;
+                transition: .5s;
+                &:hover {
+                    transition: .5s;
+                    h5 {
+                        color: var(--rv-primary);
+                    }
+                    img {
+                        transition: .5s;
+                        filter: brightness(0) invert(1);
+                    }
+                    .btnreadmore {
+                        transition: .5s;
+                        border: 1px solid rgb(var(--rv-primary-rgb)/ 1);
+                        color: var(--rv-primary);
+                        span {
+                            transform: rotate(0);
+                            border: 1px solid rgb(var(--rv-primary-rgb)/ 1);
+                        }
+                    }
+                }
+                img {
+                    transition: .5s;
+                }
+                h5 {
+                    color: var(--rv-white);
+                    transition: .5s;
+                }
+                p {
+                    color: var(--rv-white);
+                    padding-bottom: 20px;
+                }
+                .btnreadmore {
+                    padding: 5px 10px;
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    color: var(--rv-white);
+                    border-radius: 50px;
+                    border: 1px solid rgb(var(--rv-primary-rgb)/ .5);
+                    width: max-content;
+                    padding-right: 50px;
+                    position: relative;
+                    transition: .5s;
+                    span {
+                        transition: .5s;
+                        width: 36px;
+                        height: 36px;
+                        font-size: 20px;
+                        transform: rotate(-45deg);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 50%;
+                        border: 1px solid rgb(var(--rv-primary-rgb)/ .5);
+                        position: absolute;
+                        right: -1px;
+                    }
+                }
+            }
+        }
+    }
+}

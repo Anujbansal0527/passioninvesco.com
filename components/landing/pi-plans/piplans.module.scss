@@ -1,0 +1,62 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.pipsection {
+    .pipbCard {
+        background: rgb(var(--rv-primary-rgb)/0.1);
+        border: 1px solid rgb(var(--rv-primary-rgb)/.3);
+        border-radius: 10px;
+        padding: 40px 50px;
+        @include mediascreen(992px) {
+            padding: 20px 30px;
+        }
+        @include mediascreen(767px) {
+            padding: 20px;
+        }
+        .piphadding {
+            h3 {
+                padding-bottom: 0;
+            }
+        }
+    }
+    .pipRow {
+        .pipCol {
+            max-width: calc(50% - 20px);
+            @include mediascreen(992px) {
+                max-width: 100%;
+            }
+        }
+    }
+    .formcard {
+        border-radius: 10px;
+        background: var(--rv-white);
+        padding: 5px;
+        box-shadow: 0 10px 15px 0 #bbb;
+        .formcardbody {
+            border-radius: 10px;
+            border: 1px solid rgb(var(--rv-primary-rgb)/.3);
+            padding: 30px;
+            @include mediascreen(767px) {
+                padding: 20px;
+            }
+            h3 {
+                text-align: center;
+            }
+            .rvbtncard {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                .rvbtn {
+                    span {
+                        display: flex;
+                        align-items: center;
+                    }
+                }
+            }
+        }
+    }
+}

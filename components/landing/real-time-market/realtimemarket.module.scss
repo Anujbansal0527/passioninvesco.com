@@ -1,0 +1,124 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.realtimemarketRow {
+    justify-content: space-between;
+    .realtimemarketCol {
+        max-width: calc(50% - 15px);
+        @include mediascreen(1024px) {
+            max-width: 100%;
+        }
+    }
+    .realtimemarketcontent {
+        text-align: left;
+        .realtimemarkethadding {
+            span {
+                background-image: url('/images/hadding.svg');
+                background-repeat: no-repeat;
+                background-position: bottom;
+                background-size: 100% 100%;
+                padding: 10px;
+            }
+        }
+    }
+    .realtimemarketRowc {
+        justify-content: space-between;
+        .realtimemarketColc {
+            max-width: calc(50% - 15px);
+            @include mediascreen(575px) {
+                &:nth-child(1) {
+                    order: 1;
+                }
+                &:nth-child(2) {
+                    order: 3;
+                }
+                &:nth-child(3) {
+                    order: 2;
+                }
+            }
+            @include mediascreen(575px) {
+                max-width: 100%;
+            }
+            &:nth-child(1) {
+                .rvrtmitmes {
+                    animation-delay: 2s;
+                }
+            }
+            &:nth-child(2) {
+                .rvrtmitmes {
+                    animation-delay: 3s;
+                }
+            }
+            &:nth-child(3) {
+                .rvrtmitmes {
+                    animation-delay: 5s;
+                }
+            }
+            .rvrtmitmes {
+                border: 1px solid rgba(var(--rv-primary-rgb)/40%);
+                border-radius: 10px;
+                background: rgba(var(--rv-primary-rgb) / 10%);
+                box-shadow: 0 0 5px 0 #ddd;
+                padding: 20px;
+                transition: .5s;
+                animation: bounce 2.5s linear infinite;
+                p {
+                    font-weight: 600;
+                }
+                &:hover {
+                    transition: .5s;
+                    transform: translateY(-10px);
+                    box-shadow: 0 10px 10px 0 #ddd;
+                }
+                &.rvrtmlist {
+                    position: relative;
+                    text-align: left;
+                    top: 120px;
+                    margin-bottom: -80px;
+                    @include mediascreen(575px) {
+                        margin: 0;
+                        top: 0px;
+                    }
+                    h6 {
+                        color: var(--rv-secondary);
+                    }
+                    ul {
+                        padding-left: 30px;
+                        li {
+                            padding: 5px 0;
+                            list-style: disc;
+                            font-weight: 600;
+                            text-align: left;
+                            &::marker {
+                                color: var(--rv-secondary);
+                                font-size: 30px;
+                            }
+                        }
+                    }
+                }
+                .rvrtmiimage {
+                    text-align: center;
+                    img {
+                        width: 60px;
+                        height: 60px;
+                        object-fit: cover;
+                        margin: 0 auto 20px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-25px);
+    }
+}

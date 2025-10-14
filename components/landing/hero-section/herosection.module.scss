@@ -1,0 +1,182 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.hero {
+    position: relative;
+    background-color: #262626;
+    // background-image: linear-gradient(181deg, rgba(0, 202, 112, 1) 0%, rgba(3, 114, 58, 1) 100%);
+    &::before {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        content: '';
+        background-image: url('/images/background.svg');
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover;
+        z-index: 0;
+    }
+    .heroRow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 0;
+        gap: 30px;
+        @include mediascreen(1024px) {
+            flex-direction: column-reverse;
+        }
+        .rvhrContent {
+            max-width: 60%;
+            width: 100%;
+            @include mediascreen(1024px) {
+                max-width: 100%;
+                text-align: center;
+                .heroContentBody {
+                    justify-content: center;
+                    text-align: center;
+                }
+            }
+        }
+        .heroContent {
+            width: 100%;
+            color: var(--rv-white);
+            max-width: 500px;
+            @include mediascreen(1024px) {
+                max-width: 100%;
+            }
+            h1 {
+                padding: 20px 0;
+                font-size: 60px;
+                line-height: 70px;
+                color: var(--rv-primary);
+                .h1had1 {
+                    display: block;
+                }
+                .h1hadcol {
+                    position: relative;
+                    z-index: 1;
+                    color: var(--rv-white);
+                    padding: 10px 20px;
+                    &::before {
+                        content: '';
+                        width: 100%;
+                        height: 100%;
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                        background-image: url('/images/hadding.svg');
+                        background-size: contain;
+                        background-repeat: no-repeat;
+                        z-index: -1;
+                    }
+                }
+                @include mediascreen(1200px) {
+                    font-size: 50px;
+                    line-height: 60px;
+                }
+                @include mediascreen(1200px) {
+                    font-size: 32px;
+                    line-height: 40px;
+                }
+            }
+            ul {
+                display: flex;
+                justify-content: space-between;
+                padding: 20px 0;
+                @include mediascreen(575px) {
+                    flex-wrap: wrap;
+                }
+                li {
+                    position: relative;
+                    max-width: 33.3%;
+                    width: 100%;
+                    text-align: left;
+                    padding: 0 20px;
+                    color: var(--rv-primary);
+                    font-weight: 600;
+                    @include mediascreen(575px) {
+                        padding-left: 0;
+                        text-align: center;
+                    }
+                    span {
+                        display: block;
+                        @include mediascreen(575px) {
+                            display: inline;
+                        }
+                    }
+                    @include mediascreen(575px) {
+                        max-width: 100%;
+                        &::before {
+                            content: unset !important;
+                        }
+                    }
+                    &:first-child {
+                        padding-left: 0;
+                        text-align: left;
+                        @include mediascreen(575px) {
+                            text-align: center;
+                        }
+                        &::before {
+                            content: unset;
+                        }
+                    }
+                    &::before {
+                        content: '';
+                        position: absolute;
+                        left: -15%;
+                        @include mediascreen(992px) {
+                            left: -20%;
+                        }
+                        @include mediascreen(575px) {
+                            left: 0%;
+                        }
+                        top: 50%;
+                        transform: translateY(-50%);
+                        height: 70%;
+                        width: 2px;
+                        background: var(--rv-white);
+                    }
+                }
+            }
+            p {
+                margin-bottom: 20px;
+            }
+        }
+        .rvhrImage {
+            max-width: 40%;
+            width: 100%;
+            height: 100%;
+            @include mediascreen(1024px) {
+                position: relative;
+                max-width: 100%;
+            }
+            .heroImage {
+                // position: absolute;
+                // bottom: 0;
+                height: 100%;
+                max-height: 680px;
+                @include mediascreen(1024px) {
+                    position: unset;
+                }
+                .heroImg {
+                    height: 100%;
+                    img {
+                        height: 450px;
+                        object-fit: contain;
+                        object-position: bottom;
+                        @include mediascreen(1024px) {
+                            position: unset;
+                            max-height: 680px;
+                            margin: 0 auto;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

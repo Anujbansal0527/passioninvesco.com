@@ -1,0 +1,56 @@
+.pipsection .pipbCard {
+  background: rgb(var(--rv-primary-rgb)/0.1);
+  border: 1px solid rgb(var(--rv-primary-rgb)/0.3);
+  border-radius: 10px;
+  padding: 40px 50px;
+}
+@media only screen and (max-width: 992px) {
+  .pipsection .pipbCard {
+    padding: 20px 30px;
+  }
+}
+@media only screen and (max-width: 767px) {
+  .pipsection .pipbCard {
+    padding: 20px;
+  }
+}
+.pipsection .pipbCard .piphadding h3 {
+  padding-bottom: 0;
+}
+.pipsection .pipRow .pipCol {
+  max-width: calc(50% - 20px);
+}
+@media only screen and (max-width: 992px) {
+  .pipsection .pipRow .pipCol {
+    max-width: 100%;
+  }
+}
+.pipsection .formcard {
+  border-radius: 10px;
+  background: var(--rv-white);
+  padding: 5px;
+  box-shadow: 0 10px 15px 0 #bbb;
+}
+.pipsection .formcard .formcardbody {
+  border-radius: 10px;
+  border: 1px solid rgb(var(--rv-primary-rgb)/0.3);
+  padding: 30px;
+}
+@media only screen and (max-width: 767px) {
+  .pipsection .formcard .formcardbody {
+    padding: 20px;
+  }
+}
+.pipsection .formcard .formcardbody h3 {
+  text-align: center;
+}
+.pipsection .formcard .formcardbody .rvbtncard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.pipsection .formcard .formcardbody .rvbtncard .rvbtn span {
+  display: flex;
+  align-items: center;
+}

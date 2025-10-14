@@ -1,0 +1,88 @@
+@mixin mediascreen ($widthpx) {
+    @media only screen and (max-width: $widthpx) {
+        @content;
+    }
+}
+
+.sipcalculatorsection {
+    position: relative;
+    .sipcalculatorColfull {
+        max-width: 100%;
+        width: 100%;
+    }
+    .sipcalculatorCol1 {
+        max-width: calc(40% - 15px);
+        @include mediascreen(992px) {
+            max-width: calc(50% - 15px);
+        }
+        @include mediascreen(575px) {
+            max-width: 100%;
+        }
+    }
+    .sipcalculatorCol2 {
+        max-width: calc(60% - 15px);
+        @include mediascreen(992px) {
+            max-width: calc(50% - 15px);
+        }
+        @include mediascreen(575px) {
+            max-width: 100%;
+        }
+    }
+    .sipcalculatorCard {
+        border: 1px solid rgba(var(--rv-primary-rgb)/ 40%);
+        background: var(--rv-white);
+        margin-bottom: 25px;
+        text-align: center;
+        padding: 30px;
+        border-radius: 10px;
+        .sipcalculatorCardData {
+            color: var(--rv-primary);
+        }
+    }
+    .sipcalculatorRowin {
+        .sipcalculatorColin {
+            max-width: calc(33.3% - 25px);
+            border: 1px solid rgba(var(--rv-primary-rgb)/40%);
+            padding: 20px;
+            border-radius: 10px;
+            @include mediascreen(992px) {
+                max-width: calc(50% - 15px);
+            }
+            @include mediascreen(575px) {
+                max-width: 100%;
+            }
+            .sipcalculatorinputdata {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 10px;
+                label {
+                    font-size: 14px;
+                    font-weight: 600;
+                }
+                input {
+                    background: rgba(var(--rv-primary-rgb)/10%);
+                    padding: 6px 20px;
+                    max-width: 100px;
+                    width: 100%;
+                    border-radius: 3px;
+                    color: var(--rv-secondary);
+                    font-weight: 600;
+                    padding-right: 0;
+                    text-align: right;
+                }
+            }
+        }
+    }
+    .sipcalculatorchartCard {
+        border: 1px solid rgba(var(--rv-primary-rgb)/40%);
+        background: var(--rv-white);
+        border-radius: 10px;
+        padding: 30px;
+    }
+    .sectionHeading {
+        max-width: 950px;
+        text-align: center;
+        margin: 0 auto;
+    }
+}

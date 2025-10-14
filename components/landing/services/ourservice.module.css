@@ -1,0 +1,98 @@
+.ourServices {
+  background: var(--rv-bg-primary);
+}
+.ourServices .ourServiceContent {
+  margin: 0 auto;
+  max-width: 950px;
+  text-align: center;
+}
+.ourServices .ourServiceContent h3,
+.ourServices .ourServiceContent p {
+  color: var(--rv-white);
+}
+.ourServices .ourServiceList {
+  border-top: 1px solid rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+}
+.ourServices .ourServiceList .ourServiceCard {
+  max-width: 1140px;
+  border-left: 1px solid rgba(255, 255, 255, 0.7);
+  margin: 0 auto;
+}
+@media only screen and (max-width: 767px) {
+  .ourServices .ourServiceList .ourServiceCard {
+    border: unset;
+  }
+}
+.ourServices .ourServiceList .serviceItemLink {
+  padding: 40px 0;
+  display: block;
+  border-right: 1px solid rgba(255, 255, 255, 0.7);
+}
+@media only screen and (max-width: 767px) {
+  .ourServices .ourServiceList .serviceItemLink {
+    border: unset;
+  }
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem {
+  padding: 0 30px;
+  transition: 0.5s;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem:hover {
+  transition: 0.5s;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem:hover h5 {
+  color: var(--rv-primary);
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem:hover img {
+  transition: 0.5s;
+  filter: brightness(0) invert(1);
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem:hover .btnreadmore {
+  transition: 0.5s;
+  border: 1px solid rgb(var(--rv-primary-rgb)/1);
+  color: var(--rv-primary);
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem:hover .btnreadmore span {
+  transform: rotate(0);
+  border: 1px solid rgb(var(--rv-primary-rgb)/1);
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem img {
+  transition: 0.5s;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem h5 {
+  color: var(--rv-white);
+  transition: 0.5s;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem p {
+  color: var(--rv-white);
+  padding-bottom: 20px;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem .btnreadmore {
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--rv-white);
+  border-radius: 50px;
+  border: 1px solid rgb(var(--rv-primary-rgb)/0.5);
+  width: -moz-max-content;
+  width: max-content;
+  padding-right: 50px;
+  position: relative;
+  transition: 0.5s;
+}
+.ourServices .ourServiceList .serviceItemLink .serviceItem .btnreadmore span {
+  transition: 0.5s;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgb(var(--rv-primary-rgb)/0.5);
+  position: absolute;
+  right: -1px;
+}

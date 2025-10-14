@@ -1,0 +1,61 @@
+.ourFaqs {
+  background: var(--rv-bg-primary) url("/images/faq-bg.webp");
+  background-size: contain;
+}
+.ourFaqs .ourFaqsHadding {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+.ourFaqs .ourFaqsHadding h3,
+.ourFaqs .ourFaqsHadding p {
+  color: var(--rv-white);
+}
+.ourFaqs .ourFaqsImage img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.ourFaqs .ourFaqsContent {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.ourFaqs .ourFaqsContent .ourFaqsCard {
+  margin-bottom: 30px;
+  border-radius: 10px;
+  border-color: #383838;
+  border-width: 1px;
+  border-style: solid;
+}
+.ourFaqs .ourFaqsContent .ourFaqsCard .FaqSSbtitle {
+  color: var(--rv-white);
+  border-radius: 8px;
+  padding-right: 40px;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  position: relative;
+  justify-content: start;
+  text-align: left;
+  padding: 15px;
+  padding-right: 40px;
+  justify-content: space-between;
+}
+.ourFaqs .ourFaqsContent .ourFaqsCard .FaqSSbtitle.active {
+  background: #333333;
+  color: var(--rv-primary);
+}
+.ourFaqs .ourFaqsContent .ourFaqsCard .FaqSSbtitle .FaqSectionButton {
+  position: absolute;
+  right: 15px;
+  font-size: 20px;
+  line-height: 20px;
+}
+.ourFaqs .FaqSectiondisc {
+  padding: 15px;
+  transition: 0.5s;
+}
+.ourFaqs .FaqSectiondisc p {
+  color: var(--rv-white);
+}

@@ -1,0 +1,51 @@
+.sipcalculatorsection {
+  position: relative;
+}
+
+/* Card Styling */
+.sipCard {
+  border: 1px solid rgba(var(--rv-primary-rgb)/40%);
+  background: var(--rv-white);
+  padding: 25px 20px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.sipCardData {
+  color: var(--rv-primary);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Chart Card */
+.sipChartCard {
+  border: 1px solid rgba(var(--rv-primary-rgb)/40%);
+  background: var(--rv-white);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+/* Input styling */
+.sipInput {
+  background: rgba(var(--rv-primary-rgb)/10%);
+  padding: 6px 15px;
+  border-radius: 6px;
+  width: 30%;
+  font-weight: 600;
+  color: var(--rv-secondary);
+  text-align: right;
+  margin-bottom: 8px;
+}
+
+
+/* For multi-line container spacing */
+@media (max-width: 768px) {
+  .sipCard {
+    width: 100%;
+  }
+  .sipChartCard {
+    width: 100%;
+  }
+}
